@@ -21,7 +21,7 @@ checklist à remettre au propriétaire du projet.
 ### Phase 0a — autonome, local
 
 - `git init` + déplacement des documents de plan dans `docs/`, `.gitignore`, `.editorconfig`
-- `create-next-app` — Next.js 15, TypeScript strict, App Router
+- `create-next-app` — Next.js 16, TypeScript strict, App Router
 - Tailwind + shadcn/ui, thème aux couleurs Glow & Co (vert sauge / crème / doré)
 - ESLint + Prettier + Husky (pre-commit : lint + typecheck)
 - Vitest et Playwright configurés

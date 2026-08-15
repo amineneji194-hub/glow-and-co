@@ -45,5 +45,11 @@ yarn-error.log*
 .DS_Store
 Thumbs.db
 
+# Vercel
+.vercel
+
+# Certificates
+*.pem
+
 # Misc
 *.tsbuildinfo

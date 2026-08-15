@@ -24,7 +24,7 @@ Lis CLAUDE.md et tous les fichiers de docs/ avant de faire quoi que ce soit.
 
 Contexte : on construit une application de réservation et de gestion pour Glow & Co,
 un studio hair / make-up / nails / spa à Hammam-Lif en Tunisie. Application dédiée
-mono-salon, en français, sur Next.js 15 + Supabase. Tout le plan est dans docs/.
+mono-salon, en français, sur Next.js 16 + Supabase. Tout le plan est dans docs/.
 
 Avant d'écrire du code, fais-moi trois choses :
 

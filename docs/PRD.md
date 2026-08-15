@@ -4,7 +4,7 @@ Application de réservation et de gestion pour **Glow & Co**, studio hair, make-
 nails & spa à Hammam-Lif (Tunisie).
 
 - **Type de produit :** application dédiée mono-salon (pas de multi-tenant en v1)
-- **Stack :** Next.js 15 (App Router) + Supabase + TypeScript + Tailwind + shadcn/ui
+- **Stack :** Next.js 16 (App Router) + Supabase + TypeScript + Tailwind + shadcn/ui
 - **Langue :** français uniquement, mais **tout le texte passe par i18n dès le jour 1**
 - **Périmètre v1 :** moteur de réservation + agenda + fiches clientes + caisse
 - **Notifications v1 :** WhatsApp (avec repli `wa.me`, voir 00-RESEARCH.md §3)

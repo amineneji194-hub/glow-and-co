@@ -32,7 +32,7 @@ foi** — ou signale-moi la contradiction avant de trancher tout seul.
 
 ## Stack
 
-Next.js 15 (App Router, React 19, TypeScript strict) · Supabase (Postgres, Auth, RLS,
+Next.js 16 (App Router, React 19, TypeScript strict) · Supabase (Postgres, Auth, RLS,
 Realtime, Storage) · Tailwind + shadcn/ui · react-hook-form + Zod · date-fns-tz ·
 TanStack Query · next-intl (locale `fr` uniquement) · Vitest + Playwright · Vercel.
 

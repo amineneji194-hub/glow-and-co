@@ -6,7 +6,7 @@
 
 | Couche | Choix | Pourquoi |
 |---|---|---|
-| Framework | **Next.js 15**, App Router, React 19, TypeScript strict | Server Components pour l'agenda (gros volume de données), Server Actions pour les mutations, une seule base de code pour le site public et le back-office |
+| Framework | **Next.js 16**, App Router, React 19, TypeScript strict | Server Components pour l'agenda (gros volume de données), Server Actions pour les mutations, une seule base de code pour le site public et le back-office |
 | Base + Auth + Storage + Realtime | **Supabase** | Postgres complet (on a besoin de `btree_gist`, des contraintes d'exclusion, des triggers), RLS, temps réel sur l'agenda, stockage des photos avant/après |
 | UI | **Tailwind CSS + shadcn/ui** | Rapide à styler à la marque Glow & Co, composants accessibles, pas de dette de design system |
 | Formulaires | **react-hook-form + Zod** | Le même schéma Zod valide côté client et côté serveur |

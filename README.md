@@ -9,7 +9,7 @@ Arous, Tunisie), destiné à être exécuté par Claude Code.
 | Sujet | Décision |
 |---|---|
 | Forme du produit | Application dédiée **mono-salon** (pas de multi-tenant, pas de marketplace) |
-| Stack | Next.js 15 + Supabase + TypeScript + Tailwind + shadcn/ui |
+| Stack | Next.js 16 + Supabase + TypeScript + Tailwind + shadcn/ui |
 | Périmètre v1 | Moteur de réservation + agenda, fiches clientes + caisse |
 | Réservation | Page publique **et** saisie par la réception |
 | Langue | Français uniquement, structure i18n en place pour l'arabe plus tard |
