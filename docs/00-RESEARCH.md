@@ -8,19 +8,19 @@
 
 ## 1. Le client
 
-| Champ | Valeur |
-|---|---|
-| Nom | **Glow & Co** |
-| Positionnement affiché | « STUDIO HAIR & MAKEUP » / logo : « Hair – Make Up – Nails », mention « Bridal Make Up & Spa », EST. 2019 |
-| Fondatrice | Safa Lazrag |
-| Adresse | Boumhal Bel Air (près de la station-service Shell), Hammam-Lif, Ben Arous, Tunisie |
-| Téléphone | 29 340 101 |
-| Horaires affichés | 7j/7 • 10h – 19h |
-| Catégorie Facebook | Beauté, cosmétique et soins |
-| Audience Facebook | ~36 000 abonnés |
-| Audience Instagram | ~8 100 abonnés (@glowandco1) |
-| Avis | « Recommandé par 34 % » sur **6 avis seulement** — échantillon trop faible pour être significatif, mais c'est le seul signal public disponible |
-| Site web / lien de réservation | **Aucun** — c'est précisément le trou que ce projet comble |
+| Champ                          | Valeur                                                                                                                                         |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nom                            | **Glow & Co**                                                                                                                                  |
+| Positionnement affiché         | « STUDIO HAIR & MAKEUP » / logo : « Hair – Make Up – Nails », mention « Bridal Make Up & Spa », EST. 2019                                      |
+| Fondatrice                     | Safa Lazrag                                                                                                                                    |
+| Adresse                        | Boumhal Bel Air (près de la station-service Shell), Hammam-Lif, Ben Arous, Tunisie                                                             |
+| Téléphone                      | 29 340 101                                                                                                                                     |
+| Horaires affichés              | 7j/7 • 10h – 19h                                                                                                                               |
+| Catégorie Facebook             | Beauté, cosmétique et soins                                                                                                                    |
+| Audience Facebook              | ~36 000 abonnés                                                                                                                                |
+| Audience Instagram             | ~8 100 abonnés (@glowandco1)                                                                                                                   |
+| Avis                           | « Recommandé par 34 % » sur **6 avis seulement** — échantillon trop faible pour être significatif, mais c'est le seul signal public disponible |
+| Site web / lien de réservation | **Aucun** — c'est précisément le trou que ce projet comble                                                                                     |
 
 ### Ce que révèle le contenu publié
 
@@ -64,13 +64,13 @@ Ce que ça coûte concrètement, et que l'application doit supprimer :
 
 ### Acteurs identifiés sur la réservation beauté en Tunisie
 
-| Acteur | Type | Remarque |
-|---|---|---|
-| [BeautyZayn](https://www.beautyzayn.com/) | Marketplace TN + app Android | Annuaire + réservation, positionné « au meilleur prix » |
-| [Rezervy](https://rezervy.io/) | Réservation salon TN | Orienté coiffure |
-| [TunCut](https://www.tuncut.com/) | Marketplace TN | Multilingue FR/AR/EN, beauté & ongles |
-| [Glamour.tn](https://glamour.tn/) | Marketplace TN | Coiffure, spa, massage |
-| [Fresha](https://www.fresha.com/lp/en/bt/beauty-salons/in/tunisia) | Global | Présent en TN, gratuit pour le salon, monétise les paiements |
+| Acteur                                                             | Type                         | Remarque                                                     |
+| ------------------------------------------------------------------ | ---------------------------- | ------------------------------------------------------------ |
+| [BeautyZayn](https://www.beautyzayn.com/)                          | Marketplace TN + app Android | Annuaire + réservation, positionné « au meilleur prix »      |
+| [Rezervy](https://rezervy.io/)                                     | Réservation salon TN         | Orienté coiffure                                             |
+| [TunCut](https://www.tuncut.com/)                                  | Marketplace TN               | Multilingue FR/AR/EN, beauté & ongles                        |
+| [Glamour.tn](https://glamour.tn/)                                  | Marketplace TN               | Coiffure, spa, massage                                       |
+| [Fresha](https://www.fresha.com/lp/en/bt/beauty-salons/in/tunisia) | Global                       | Présent en TN, gratuit pour le salon, monétise les paiements |
 
 **Ce que ça implique pour nous.** Le choix retenu est une **application dédiée à
 Glow & Co**, pas une marketplace. C'est le bon appel : sur une marketplace, Glow & Co
@@ -111,12 +111,12 @@ Mais il y a un piège d'implémentation qu'il faut absolument anticiper.
 Meta est passé d'une facturation **par conversation** à une facturation **par message**
 le **1er juillet 2025**. Quatre catégories :
 
-| Catégorie | Usage | Coût |
-|---|---|---|
-| **Service** | Réponse dans une fenêtre de 24 h ouverte par la cliente | **Gratuit**, sans plafond (le plafond de 1 000/mois a sauté le 1er nov. 2024) |
-| **Utility** | Confirmation de RDV, rappel, modification | La moins chère — et **gratuite** si envoyée dans une fenêtre de service ouverte |
-| **Authentication** | OTP | Tarif propre par marché |
-| **Marketing** | Promos, relances | La plus chère, toujours facturée |
+| Catégorie          | Usage                                                   | Coût                                                                            |
+| ------------------ | ------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| **Service**        | Réponse dans une fenêtre de 24 h ouverte par la cliente | **Gratuit**, sans plafond (le plafond de 1 000/mois a sauté le 1er nov. 2024)   |
+| **Utility**        | Confirmation de RDV, rappel, modification               | La moins chère — et **gratuite** si envoyée dans une fenêtre de service ouverte |
+| **Authentication** | OTP                                                     | Tarif propre par marché                                                         |
+| **Marketing**      | Promos, relances                                        | La plus chère, toujours facturée                                                |
 
 Nos messages transactionnels (confirmation, rappel, annulation) sont des **utility
 templates** — la catégorie la moins chère. Les tarifs exacts pour la Tunisie ne sont pas

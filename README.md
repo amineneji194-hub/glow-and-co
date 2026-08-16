@@ -6,29 +6,29 @@ Arous, Tunisie), destiné à être exécuté par Claude Code.
 
 ## Les décisions déjà prises
 
-| Sujet | Décision |
-|---|---|
-| Forme du produit | Application dédiée **mono-salon** (pas de multi-tenant, pas de marketplace) |
-| Stack | Next.js 16 + Supabase + TypeScript + Tailwind + shadcn/ui |
-| Périmètre v1 | Moteur de réservation + agenda, fiches clientes + caisse |
-| Réservation | Page publique **et** saisie par la réception |
-| Langue | Français uniquement, structure i18n en place pour l'arabe plus tard |
-| Planification | Praticiennes **et** ressources physiques (cabines, tables, hammam) |
-| Notifications | **WhatsApp dès le jour 1**, avec repli `wa.me` |
-| Base de code | Nouvelle, sans reprise de Joseph Coiff |
-| Modèle économique | À décider plus tard |
+| Sujet             | Décision                                                                    |
+| ----------------- | --------------------------------------------------------------------------- |
+| Forme du produit  | Application dédiée **mono-salon** (pas de multi-tenant, pas de marketplace) |
+| Stack             | Next.js 16 + Supabase + TypeScript + Tailwind + shadcn/ui                   |
+| Périmètre v1      | Moteur de réservation + agenda, fiches clientes + caisse                    |
+| Réservation       | Page publique **et** saisie par la réception                                |
+| Langue            | Français uniquement, structure i18n en place pour l'arabe plus tard         |
+| Planification     | Praticiennes **et** ressources physiques (cabines, tables, hammam)          |
+| Notifications     | **WhatsApp dès le jour 1**, avec repli `wa.me`                              |
+| Base de code      | Nouvelle, sans reprise de Joseph Coiff                                      |
+| Modèle économique | À décider plus tard                                                         |
 
 ## Les fichiers
 
-| Fichier | À quoi il sert |
-|---|---|
-| **`CLAUDE.md`** | Contexte permanent de Claude Code. **À la racine du dépôt.** |
-| **`KICKOFF-PROMPT.md`** | Les prompts à coller dans ton terminal, phase par phase |
-| `00-RESEARCH.md` | Recherche sur Glow & Co, le marché tunisien, WhatsApp, les questions ouvertes |
-| `PRD.md` | Fonctionnalités, rôles, règles métier, critères d'acceptation |
-| `SCHEMA.md` | Schéma PostgreSQL complet, normatif |
-| `ARCHITECTURE.md` | Stack, structure, **algorithme du moteur de disponibilité**, sécurité |
-| `ROADMAP.md` | 8 phases, critères de sortie, risques |
+| Fichier                 | À quoi il sert                                                                |
+| ----------------------- | ----------------------------------------------------------------------------- |
+| **`CLAUDE.md`**         | Contexte permanent de Claude Code. **À la racine du dépôt.**                  |
+| **`KICKOFF-PROMPT.md`** | Les prompts à coller dans ton terminal, phase par phase                       |
+| `00-RESEARCH.md`        | Recherche sur Glow & Co, le marché tunisien, WhatsApp, les questions ouvertes |
+| `PRD.md`                | Fonctionnalités, rôles, règles métier, critères d'acceptation                 |
+| `SCHEMA.md`             | Schéma PostgreSQL complet, normatif                                           |
+| `ARCHITECTURE.md`       | Stack, structure, **algorithme du moteur de disponibilité**, sécurité         |
+| `ROADMAP.md`            | 8 phases, critères de sortie, risques                                         |
 
 ## Mise en place
 

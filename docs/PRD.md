@@ -41,12 +41,12 @@ ordre.
 
 ## 2. Utilisateurs et rôles
 
-| Rôle | Qui | Ce qu'il peut faire |
-|---|---|---|
-| `client` (anonyme) | Les clientes de Glow & Co | Réserver depuis le site public sans créer de compte. Consulter/annuler via un lien magique reçu par WhatsApp. |
-| `staff` | Une praticienne | Voir **son** agenda, voir les fiches des clientes qu'elle traite, encaisser un ticket, marquer arrivée/no-show. |
-| `manager` | Réception | Tout l'agenda, création/modification/annulation de tout RDV, fiches clientes complètes, caisse, ouverture/clôture de journée. |
-| `owner` | Safa | Tout, plus : réglages du salon, services et tarifs, équipe, ressources, commissions, rapports financiers, export. |
+| Rôle               | Qui                       | Ce qu'il peut faire                                                                                                           |
+| ------------------ | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| `client` (anonyme) | Les clientes de Glow & Co | Réserver depuis le site public sans créer de compte. Consulter/annuler via un lien magique reçu par WhatsApp.                 |
+| `staff`            | Une praticienne           | Voir **son** agenda, voir les fiches des clientes qu'elle traite, encaisser un ticket, marquer arrivée/no-show.               |
+| `manager`          | Réception                 | Tout l'agenda, création/modification/annulation de tout RDV, fiches clientes complètes, caisse, ouverture/clôture de journée. |
+| `owner`            | Safa                      | Tout, plus : réglages du salon, services et tarifs, équipe, ressources, commissions, rapports financiers, export.             |
 
 **Décision :** pas de compte obligatoire pour réserver. Une cliente tunisienne
 n'ouvrira pas un compte pour prendre un RDV coiffure. Identification par **numéro de
@@ -90,7 +90,7 @@ demi-journée, parfois pour plusieurs personnes (la mariée + ses amies).
 
 → Un `package` est une liste ordonnée de prestations. Réserver un forfait crée **un
 rendez-vous parent avec N segments enchaînés**, chacun avec sa praticienne et sa
-ressource. Le moteur doit trouver une combinaison où *toute la chaîne* tient.
+ressource. Le moteur doit trouver une combinaison où _toute la chaîne_ tient.
 
 ### 3.4 Prestations à suivi
 
@@ -185,14 +185,14 @@ Une page, à sa marque, dont l'URL vit dans la bio Instagram et Facebook.
 
 ### 4.6 Notifications WhatsApp
 
-| Événement | Message | Timing |
-|---|---|---|
-| Réservation confirmée | Récap + adresse + lien de gestion | Immédiat |
-| Rappel | Rappel du RDV + lien de gestion | J-1 à 18h **[À CONFIRMER]** |
-| RDV déplacé | Nouveau créneau | Immédiat |
-| Annulation | Confirmation d'annulation | Immédiat |
-| Place libérée (liste d'attente) | Proposition de créneau | Immédiat |
-| Rappel de retouche | Invitation à reprendre RDV | J-`followup_after_days` |
+| Événement                       | Message                           | Timing                      |
+| ------------------------------- | --------------------------------- | --------------------------- |
+| Réservation confirmée           | Récap + adresse + lien de gestion | Immédiat                    |
+| Rappel                          | Rappel du RDV + lien de gestion   | J-1 à 18h **[À CONFIRMER]** |
+| RDV déplacé                     | Nouveau créneau                   | Immédiat                    |
+| Annulation                      | Confirmation d'annulation         | Immédiat                    |
+| Place libérée (liste d'attente) | Proposition de créneau            | Immédiat                    |
+| Rappel de retouche              | Invitation à reprendre RDV        | J-`followup_after_days`     |
 
 Toutes les notifications passent par une file de messages en base (`notifications`) avec
 statut, tentatives et erreur — jamais un `fetch` en direct depuis le code métier.

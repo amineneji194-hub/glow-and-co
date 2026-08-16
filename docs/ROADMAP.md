@@ -225,11 +225,11 @@ mode repli, un message prêt à envoyer en un clic.
 
 ## Risques
 
-| Risque | Impact | Réponse |
-|---|---|---|
-| Validation WhatsApp Business longue ou refusée | Élevé | Repli `wa.me` codé dès la phase 5 — le produit ne dépend pas de Meta |
-| Grille tarifaire et durées réelles inconnues | Moyen | Seed provisoire, écran de réglages complet dès la phase 1 |
-| L'équipe continue d'utiliser le papier | **Élevé** | Formation, saisie ultra-rapide, et migration franche : on retire le carnet |
-| Sur-modélisation du moteur (forfaits, capacité) | Moyen | Glouton plutôt qu'exhaustif, capacité gérée par ressources filles |
-| Clientes qui réservent puis ne viennent pas | Moyen | Rappels, compteur no-show, passage en validation manuelle au-delà du seuil |
-| Doublons de fiches clientes | Moyen | Normalisation E.164 obligatoire + outil de fusion |
+| Risque                                          | Impact    | Réponse                                                                    |
+| ----------------------------------------------- | --------- | -------------------------------------------------------------------------- |
+| Validation WhatsApp Business longue ou refusée  | Élevé     | Repli `wa.me` codé dès la phase 5 — le produit ne dépend pas de Meta       |
+| Grille tarifaire et durées réelles inconnues    | Moyen     | Seed provisoire, écran de réglages complet dès la phase 1                  |
+| L'équipe continue d'utiliser le papier          | **Élevé** | Formation, saisie ultra-rapide, et migration franche : on retire le carnet |
+| Sur-modélisation du moteur (forfaits, capacité) | Moyen     | Glouton plutôt qu'exhaustif, capacité gérée par ressources filles          |
+| Clientes qui réservent puis ne viennent pas     | Moyen     | Rappels, compteur no-show, passage en validation manuelle au-delà du seuil |
+| Doublons de fiches clientes                     | Moyen     | Normalisation E.164 obligatoire + outil de fusion                          |

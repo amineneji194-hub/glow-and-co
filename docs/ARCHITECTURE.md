@@ -4,19 +4,19 @@
 
 ## 1. Stack
 
-| Couche | Choix | Pourquoi |
-|---|---|---|
-| Framework | **Next.js 16**, App Router, React 19, TypeScript strict | Server Components pour l'agenda (gros volume de données), Server Actions pour les mutations, une seule base de code pour le site public et le back-office |
-| Base + Auth + Storage + Realtime | **Supabase** | Postgres complet (on a besoin de `btree_gist`, des contraintes d'exclusion, des triggers), RLS, temps réel sur l'agenda, stockage des photos avant/après |
-| UI | **Tailwind CSS + shadcn/ui** | Rapide à styler à la marque Glow & Co, composants accessibles, pas de dette de design system |
-| Formulaires | **react-hook-form + Zod** | Le même schéma Zod valide côté client et côté serveur |
-| Dates | **date-fns + date-fns-tz**, locale `fr` | Léger. `Africa/Tunis` explicite partout. |
-| État serveur | **TanStack Query** (back-office uniquement) | Cache et invalidations sur l'agenda |
-| Calendrier | **Composant maison** au-dessus d'une grille CSS | Les libs de calendrier gèrent mal le multi-ressource + temps de pause. Le composant maison est le bon investissement ici. |
-| Tâches planifiées | **Supabase `pg_cron`** + Edge Function | Rappels J-1, relances de retouche, expiration de liste d'attente |
-| Tests | **Vitest** (unitaire) + **Playwright** (E2E) | Le moteur de disponibilité doit être couvert par des tests unitaires denses |
-| Hébergement | **Vercel** (app) + Supabase (données) | Déploiement trivial |
-| i18n | **next-intl**, une seule locale `fr` active | Zéro chaîne en dur. Ajouter l'arabe plus tard = ajouter un fichier JSON. |
+| Couche                           | Choix                                                   | Pourquoi                                                                                                                                                  |
+| -------------------------------- | ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Framework                        | **Next.js 16**, App Router, React 19, TypeScript strict | Server Components pour l'agenda (gros volume de données), Server Actions pour les mutations, une seule base de code pour le site public et le back-office |
+| Base + Auth + Storage + Realtime | **Supabase**                                            | Postgres complet (on a besoin de `btree_gist`, des contraintes d'exclusion, des triggers), RLS, temps réel sur l'agenda, stockage des photos avant/après  |
+| UI                               | **Tailwind CSS + shadcn/ui**                            | Rapide à styler à la marque Glow & Co, composants accessibles, pas de dette de design system                                                              |
+| Formulaires                      | **react-hook-form + Zod**                               | Le même schéma Zod valide côté client et côté serveur                                                                                                     |
+| Dates                            | **date-fns + date-fns-tz**, locale `fr`                 | Léger. `Africa/Tunis` explicite partout.                                                                                                                  |
+| État serveur                     | **TanStack Query** (back-office uniquement)             | Cache et invalidations sur l'agenda                                                                                                                       |
+| Calendrier                       | **Composant maison** au-dessus d'une grille CSS         | Les libs de calendrier gèrent mal le multi-ressource + temps de pause. Le composant maison est le bon investissement ici.                                 |
+| Tâches planifiées                | **Supabase `pg_cron`** + Edge Function                  | Rappels J-1, relances de retouche, expiration de liste d'attente                                                                                          |
+| Tests                            | **Vitest** (unitaire) + **Playwright** (E2E)            | Le moteur de disponibilité doit être couvert par des tests unitaires denses                                                                               |
+| Hébergement                      | **Vercel** (app) + Supabase (données)                   | Déploiement trivial                                                                                                                                       |
+| i18n                             | **next-intl**, une seule locale `fr` active             | Zéro chaîne en dur. Ajouter l'arabe plus tard = ajouter un fichier JSON.                                                                                  |
 
 **Interdits explicites**
 
@@ -93,14 +93,14 @@ glow-and-co/
 
 ## 3. Modèle d'exécution
 
-| Besoin | Mécanisme |
-|---|---|
-| Affichage du catalogue, de la vitrine | Server Components + `revalidate` (données quasi statiques) |
-| Calcul des créneaux disponibles | **RPC Postgres** `get_availability()` appelée depuis une Server Action |
-| Création d'une réservation publique | **RPC Postgres** `create_booking()`, transactionnelle |
-| Mutations back-office | Server Actions, validation Zod, `revalidatePath` |
-| Mise à jour temps réel de l'agenda | Supabase Realtime, abonnement sur `appointments` et `appointment_items` |
-| Rappels planifiés | `pg_cron` toutes les 5 min → Edge Function `dispatch-notifications` |
+| Besoin                                | Mécanisme                                                               |
+| ------------------------------------- | ----------------------------------------------------------------------- |
+| Affichage du catalogue, de la vitrine | Server Components + `revalidate` (données quasi statiques)              |
+| Calcul des créneaux disponibles       | **RPC Postgres** `get_availability()` appelée depuis une Server Action  |
+| Création d'une réservation publique   | **RPC Postgres** `create_booking()`, transactionnelle                   |
+| Mutations back-office                 | Server Actions, validation Zod, `revalidatePath`                        |
+| Mise à jour temps réel de l'agenda    | Supabase Realtime, abonnement sur `appointments` et `appointment_items` |
+| Rappels planifiés                     | `pg_cron` toutes les 5 min → Edge Function `dispatch-notifications`     |
 
 **Pourquoi le moteur de disponibilité vit dans Postgres et pas dans TypeScript.** Le
 calcul lit énormément de lignes (occupations, horaires, congés) et la création doit être
@@ -251,7 +251,7 @@ le **vrai RPC**, pas une copie :
 
 ```ts
 export interface NotificationChannel {
-  readonly id: 'whatsapp_api' | 'whatsapp_link' | 'sms' | 'email';
+  readonly id: "whatsapp_api" | "whatsapp_link" | "sms" | "email";
   send(msg: RenderedMessage): Promise<SendResult>;
 }
 ```

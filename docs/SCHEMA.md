@@ -8,15 +8,15 @@ schéma, pas l'inverse. Toute modification passe par une nouvelle migration dans
 
 ## Conventions, non négociables
 
-| Règle | Raison |
-|---|---|
-| Argent en **millimes** (`integer`), jamais en float | Le dinar tunisien a 3 décimales. `19.900 TND` = `19900`. Un float produit des écarts visibles en caisse. |
-| Dates en **`timestamptz`**, stockées UTC | Affichage en `Africa/Tunis` côté client uniquement. |
-| Clés primaires **`uuid` `gen_random_uuid()`** | Génération côté client possible, pas de fuite de volumétrie. |
-| Suppression **logique** (`deleted_at timestamptz`) | On n'efface jamais un RDV ni un ticket. |
-| `created_at` / `updated_at` sur toutes les tables | `updated_at` maintenu par trigger. |
-| Noms de tables au **pluriel**, colonnes en `snake_case` | Convention Supabase. |
-| **RLS activée sur toutes les tables**, sans exception | Y compris celles jugées « publiques ». |
+| Règle                                                   | Raison                                                                                                   |
+| ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Argent en **millimes** (`integer`), jamais en float     | Le dinar tunisien a 3 décimales. `19.900 TND` = `19900`. Un float produit des écarts visibles en caisse. |
+| Dates en **`timestamptz`**, stockées UTC                | Affichage en `Africa/Tunis` côté client uniquement.                                                      |
+| Clés primaires **`uuid` `gen_random_uuid()`**           | Génération côté client possible, pas de fuite de volumétrie.                                             |
+| Suppression **logique** (`deleted_at timestamptz`)      | On n'efface jamais un RDV ni un ticket.                                                                  |
+| `created_at` / `updated_at` sur toutes les tables       | `updated_at` maintenu par trigger.                                                                       |
+| Noms de tables au **pluriel**, colonnes en `snake_case` | Convention Supabase.                                                                                     |
+| **RLS activée sur toutes les tables**, sans exception   | Y compris celles jugées « publiques ».                                                                   |
 
 Extensions requises :
 
@@ -98,11 +98,11 @@ chevauchent pas. Toujours construire avec `tstzrange(a, b, '[)')`.
 Une coloration : application 30 min → pose 45 min → rinçage/brushing 40 min.
 Un `appointment_item` unique produit **trois** `occupancy_blocks` :
 
-| kind | subject | plage | commentaire |
-|---|---|---|---|
-| `staff` | la coloriste | 10:00 – 10:30 | application |
-| `staff` | la coloriste | 11:15 – 11:55 | rinçage + brushing |
-| `resource` | le fauteuil | 10:00 – 11:55 | la cliente reste assise tout du long |
+| kind       | subject      | plage         | commentaire                          |
+| ---------- | ------------ | ------------- | ------------------------------------ |
+| `staff`    | la coloriste | 10:00 – 10:30 | application                          |
+| `staff`    | la coloriste | 11:15 – 11:55 | rinçage + brushing                   |
+| `resource` | le fauteuil  | 10:00 – 11:55 | la cliente reste assise tout du long |
 
 La coloriste est donc **réellement libre de 10:30 à 11:15** et le moteur peut y placer
 un autre RDV. C'est du chiffre d'affaires que la modélisation naïve jette à la poubelle.
@@ -394,9 +394,10 @@ create table client_photos (
 > tape au téléphone. **Normalisation obligatoire en E.164 à l'écriture** — sinon
 > `29340101`, `29 340 101` et `+21629340101` créent trois fiches pour la même personne.
 > Prévoir une fonction `normalize_tn_phone(text)` et l'appeler dans un trigger `before
-> insert or update`.
+insert or update`.
 
 > **Deux mécanismes distincts de gestion des mauvais payeurs — à ne pas confondre.**
+>
 > - **`no_show_count >= no_show_threshold`** → **automatique et réversible**. La
 >   réservation en ligne passe en `pending` au lieu de `confirmed`. C'est un **filtre
 >   doux**, pas une porte fermée : le salon valide manuellement, et le compteur redescend
@@ -573,12 +574,13 @@ create table waitlist_entries (
    `starts_at` / `ends_at` affichés. Raison : le tampon sert à la praticienne (nettoyage,
    notes, transition), pas au local — le fauteuil est libre dès que la cliente se lève.
 
-   | Cas | Bloc(s) staff | Bloc(s) resource | Affichage |
-   |---|---|---|---|
+   | Cas                                         | Bloc(s) staff    | Bloc(s) resource | Affichage         |
+   | ------------------------------------------- | ---------------- | ---------------- | ----------------- |
    | Prestation 10:00–11:00, tampon après 10 min | `[10:00, 11:10)` | `[10:00, 11:00)` | « 10h00 – 11h00 » |
 
    Sur une prestation **à pause**, le tampon avant s'ajoute au **premier** bloc staff, le
    tampon après au **dernier** bloc staff.
+
 3. **`appointments_toggle_occupancy`** — au passage en `cancelled` ou `no_show`, met
    `active = false` sur tous les blocs du RDV. Au retour en `confirmed`, les réactive
    (et l'exclusion refusera si le créneau a été repris entre-temps — comportement
@@ -783,16 +785,16 @@ $$;
 
 Modèle à appliquer :
 
-| Table | anon | staff | manager / owner |
-|---|---|---|---|
-| `services`, `service_categories`, `packages`, `staff` (champs publics) | **lecture** si `is_active` | lecture | tout |
-| `clients` | **aucun accès direct** | **lecture de toutes les fiches**, écriture sauf `is_blocked` | tout |
-| `appointments`, `appointment_items` | **aucun accès direct** | **lecture de tout l'agenda**, écriture sur ses propres items | tout |
-| `tickets`, `payments`, `cash_sessions` | aucun | lecture/écriture de ses tickets | tout |
-| `salon_settings`, `opening_hours`, `resources` | lecture | lecture | écriture : owner |
-| `audit_log` | aucun | aucun | lecture : owner |
-| `occupancy_blocks` | aucun | lecture | tout |
-| `notifications` | aucun | lecture | tout |
+| Table                                                                  | anon                       | staff                                                        | manager / owner  |
+| ---------------------------------------------------------------------- | -------------------------- | ------------------------------------------------------------ | ---------------- |
+| `services`, `service_categories`, `packages`, `staff` (champs publics) | **lecture** si `is_active` | lecture                                                      | tout             |
+| `clients`                                                              | **aucun accès direct**     | **lecture de toutes les fiches**, écriture sauf `is_blocked` | tout             |
+| `appointments`, `appointment_items`                                    | **aucun accès direct**     | **lecture de tout l'agenda**, écriture sur ses propres items | tout             |
+| `tickets`, `payments`, `cash_sessions`                                 | aucun                      | lecture/écriture de ses tickets                              | tout             |
+| `salon_settings`, `opening_hours`, `resources`                         | lecture                    | lecture                                                      | écriture : owner |
+| `audit_log`                                                            | aucun                      | aucun                                                        | lecture : owner  |
+| `occupancy_blocks`                                                     | aucun                      | lecture                                                      | tout             |
+| `notifications`                                                        | aucun                      | lecture                                                      | tout             |
 
 Toute réservation publique passe **exclusivement** par les RPC `get_availability()` et
 `create_booking()` (voir ARCHITECTURE.md §4). C'est ce qui empêche un visiteur de lire

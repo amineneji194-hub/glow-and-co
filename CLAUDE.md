@@ -19,13 +19,13 @@ produit résout.
 
 ## Documents de référence
 
-| Fichier | Contenu |
-|---|---|
-| `docs/00-RESEARCH.md` | Le client, le marché tunisien, les contraintes WhatsApp, les questions ouvertes |
-| `docs/PRD.md` | Fonctionnalités, rôles, règles métier, critères d'acceptation |
-| `docs/SCHEMA.md` | **Schéma de base normatif.** Le code suit le schéma. |
-| `docs/ARCHITECTURE.md` | Stack, structure, moteur de disponibilité, notifications, sécurité |
-| `docs/ROADMAP.md` | Les 8 phases et leurs critères de sortie |
+| Fichier                | Contenu                                                                         |
+| ---------------------- | ------------------------------------------------------------------------------- |
+| `docs/00-RESEARCH.md`  | Le client, le marché tunisien, les contraintes WhatsApp, les questions ouvertes |
+| `docs/PRD.md`          | Fonctionnalités, rôles, règles métier, critères d'acceptation                   |
+| `docs/SCHEMA.md`       | **Schéma de base normatif.** Le code suit le schéma.                            |
+| `docs/ARCHITECTURE.md` | Stack, structure, moteur de disponibilité, notifications, sécurité              |
+| `docs/ROADMAP.md`      | Les 8 phases et leurs critères de sortie                                        |
 
 En cas de contradiction entre ces documents et du code existant, **les documents font
 foi** — ou signale-moi la contradiction avant de trancher tout seul.
