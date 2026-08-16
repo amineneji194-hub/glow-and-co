@@ -18,6 +18,9 @@ const eslintConfig = defineConfig([
     "coverage/**",
     "playwright-report/**",
     "test-results/**",
+    "src/types/database.ts",
+    "supabase/.temp/**",
+    "supabase/.branches/**",
   ]),
 ]);
 
