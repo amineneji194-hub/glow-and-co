@@ -121,5 +121,63 @@
       "DUPLICATE_BOOKING": "Vous avez déjà un rendez-vous sur ce créneau.",
       "generic": "Une erreur est survenue. Merci de réessayer."
     }
+  },
+  "admin": {
+    "login": {
+      "title": "Espace salon",
+      "subtitle": "Connectez-vous pour accéder à l'agenda.",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "submit": "Se connecter",
+      "submitting": "Connexion…",
+      "error": "E-mail ou mot de passe incorrect."
+    },
+    "nav": {
+      "agenda": "Agenda",
+      "signOut": "Déconnexion"
+    },
+    "agenda": {
+      "today": "Aujourd'hui",
+      "day": "Jour",
+      "week": "Semaine",
+      "newAppt": "Nouveau RDV",
+      "none": "Aucun rendez-vous",
+      "off": "Repos"
+    },
+    "status": {
+      "pending": "En attente",
+      "confirmed": "Confirmé",
+      "arrived": "Arrivée",
+      "in_progress": "En cours",
+      "completed": "Terminé",
+      "no_show": "Absente",
+      "cancelled": "Annulé"
+    },
+    "create": {
+      "title": "Nouveau rendez-vous",
+      "service": "Prestation",
+      "staff": "Praticienne",
+      "date": "Date",
+      "time": "Heure",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "phone": "Téléphone",
+      "submit": "Créer le rendez-vous",
+      "submitting": "Création…",
+      "cancel": "Annuler"
+    },
+    "detail": {
+      "cancelAppt": "Annuler ce rendez-vous",
+      "cancelConfirm": "Confirmer l'annulation ?",
+      "keep": "Garder",
+      "close": "Fermer",
+      "cancelling": "Annulation…"
+    },
+    "errors": {
+      "SLOT_TAKEN": "Ce créneau est déjà occupé pour cette praticienne.",
+      "INVALID_PHONE": "Numéro de téléphone invalide.",
+      "SERVICE_UNAVAILABLE": "Prestation indisponible.",
+      "generic": "Une erreur est survenue. Merci de réessayer."
+    }
   }
 }

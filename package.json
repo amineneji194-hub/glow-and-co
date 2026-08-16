@@ -15,6 +15,7 @@
     "test:watch": "vitest",
     "test:integration": "vitest run --config vitest.integration.config.mts",
     "test:e2e": "playwright test",
+    "seed:admin": "node scripts/seed-admin.mjs",
     "prepare": "husky"
   },
   "lint-staged": {

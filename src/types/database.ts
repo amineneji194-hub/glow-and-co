@@ -1775,6 +1775,21 @@ export type Database = {
         Args: never
         Returns: Database["public"]["Enums"]["user_role"]
       }
+      create_appointment_admin: {
+        Args: {
+          p_first_name: string
+          p_last_name: string
+          p_note: string
+          p_phone: string
+          p_service_id: string
+          p_slot_start: string
+          p_source: Database["public"]["Enums"]["booking_source"]
+          p_staff_id: string
+        }
+        Returns: {
+          appointment_id: string
+        }[]
+      }
       create_booking: {
         Args: {
           p_client_note: string
