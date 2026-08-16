@@ -30,6 +30,8 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: t("title"),
     description: t("description"),
+    // Démo non validée par la cliente : jamais indexée.
+    robots: { index: false, follow: false },
   };
 }
 

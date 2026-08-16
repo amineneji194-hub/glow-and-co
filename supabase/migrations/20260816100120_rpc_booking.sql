@@ -179,7 +179,8 @@ begin
   -- 6. RDV + item ; le trigger génère l'occupancy_block (exclusion = garde-fou)
   insert into appointments (client_id, status, source, starts_at, ends_at, client_note, total_millimes)
   values (v_client_id, v_status, 'online', p_slot_start, v_slot_end, nullif(p_client_note, ''), v_price)
-  returning id, manage_token into v_appt_id, v_token;
+  -- colonnes qualifiées : « manage_token » entre sinon en conflit avec le param OUT
+  returning appointments.id, appointments.manage_token into v_appt_id, v_token;
 
   begin
     insert into appointment_items (appointment_id, service_id, staff_id, starts_at, ends_at, price_millimes)

@@ -1,13 +1,125 @@
 {
   "metadata": {
-    "title": "Glow & Co",
-    "description": "Studio hair, make-up, nails & spa — Hammam-Lif"
+    "title": "Glow & Co — Studio Hair, Make-up, Nails & Spa",
+    "description": "Studio de beauté à Hammam-Lif. Coiffure, make-up, ongles, soin du visage, microblading et hammam. Réservation en ligne, 7j/7."
   },
-  "home": {
+  "nav": {
+    "services": "Prestations",
+    "team": "L'équipe",
+    "contact": "Contact",
+    "book": "Réserver"
+  },
+  "hero": {
     "eyebrow": "Hair · Make-up · Nails · Spa",
     "title": "Glow & Co",
-    "tagline": "Studio de beauté à Hammam-Lif — réservation en ligne, 7j/7.",
+    "subtitle": "Votre studio beauté à Hammam-Lif — coiffure, make-up, ongles & spa.",
+    "since": "Studio Hair & Make-up · depuis 2019",
     "ctaBook": "Prendre rendez-vous",
-    "ctaServices": "Découvrir les prestations"
+    "ctaServices": "Voir les prestations",
+    "openBadge": "Ouvert 7j/7 · 10h – 19h"
+  },
+  "about": {
+    "title": "Le studio",
+    "lead": "Fondé par Safa Lazrag en 2019, Glow & Co réunit sous un même toit coiffure, maquillage, ongles, soins du visage et hammam.",
+    "body": "Une équipe de spécialistes, des produits professionnels et une attention particulière portée à chaque cliente — du brushing quotidien au grand jour du mariage.",
+    "signature": "Safa Lazrag, fondatrice"
+  },
+  "services": {
+    "title": "Nos prestations",
+    "subtitle": "Des tarifs clairs, une réservation en quelques secondes.",
+    "from": "à partir de",
+    "minutes": "{count} min",
+    "approval": "Sur validation",
+    "book": "Réserver",
+    "followup": "Retouche incluse"
+  },
+  "packages": {
+    "title": "Forfaits",
+    "onRequest": "Sur demande",
+    "contact": "Nous contacter"
+  },
+  "team": {
+    "title": "L'équipe",
+    "subtitle": "Des mains expertes pour chaque prestation."
+  },
+  "contact": {
+    "title": "Nous trouver",
+    "hoursTitle": "Horaires",
+    "hours": "7j/7 · 10h – 19h",
+    "phoneTitle": "Téléphone",
+    "addressTitle": "Adresse",
+    "followTitle": "Suivez-nous",
+    "mapCta": "Ouvrir dans Google Maps",
+    "call": "Appeler"
+  },
+  "footer": {
+    "tagline": "Studio Hair, Make-up, Nails & Spa — Hammam-Lif",
+    "rights": "© {year} Glow & Co. Tous droits réservés.",
+    "demo": "Aperçu de démonstration"
+  },
+  "booking": {
+    "title": "Prendre rendez-vous",
+    "backHome": "Retour au studio",
+    "steps": {
+      "service": "Prestation",
+      "staff": "Praticienne",
+      "slot": "Créneau",
+      "details": "Coordonnées"
+    },
+    "service": {
+      "title": "Quelle prestation ?",
+      "duration": "{count} min",
+      "from": "à partir de"
+    },
+    "staff": {
+      "title": "Avec qui ?",
+      "any": "Peu importe",
+      "anyHint": "Plus de créneaux disponibles"
+    },
+    "slot": {
+      "title": "Choisissez un créneau",
+      "loading": "Recherche des créneaux…",
+      "none": "Aucun créneau sur cette période. Essayez plus tard ou appelez-nous.",
+      "morning": "Matin",
+      "afternoon": "Après-midi",
+      "evening": "Soir",
+      "more": "Voir plus de jours"
+    },
+    "details": {
+      "title": "Vos coordonnées",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "phone": "Téléphone",
+      "phoneHint": "Pour la confirmation par WhatsApp",
+      "note": "Note (facultatif)",
+      "submit": "Confirmer le rendez-vous",
+      "submitting": "Réservation en cours…",
+      "recap": "Récapitulatif"
+    },
+    "confirm": {
+      "titleConfirmed": "C'est réservé ! 🌿",
+      "titlePending": "Demande envoyée 🌸",
+      "confirmed": "Votre rendez-vous est confirmé. À très vite chez Glow & Co !",
+      "pending": "Votre demande a bien été reçue. Le salon vous confirmera très vite.",
+      "waCta": "Confirmer sur WhatsApp",
+      "waMessage": "Bonjour Glow & Co 🌿 Je viens de réserver {service} le {date} à {time} au nom de {name}.",
+      "newBooking": "Nouveau rendez-vous",
+      "addToCalendar": "Ajouter au calendrier"
+    },
+    "common": {
+      "next": "Continuer",
+      "back": "Retour",
+      "change": "Modifier"
+    },
+    "errors": {
+      "SLOT_TAKEN": "Ce créneau vient d'être réservé. En voici d'autres.",
+      "TOO_SOON": "Ce créneau est trop proche. Choisissez-en un plus tard.",
+      "TOO_FAR": "Ce créneau est trop loin dans le temps.",
+      "SALON_CLOSED": "Le salon est fermé à ce moment-là.",
+      "SERVICE_UNAVAILABLE": "Cette prestation n'est pas disponible en ligne.",
+      "INVALID_PHONE": "Ce numéro de téléphone n'est pas valide.",
+      "DUPLICATE_BOOKING": "Vous avez déjà un rendez-vous sur ce créneau.",
+      "generic": "Une erreur est survenue. Merci de réessayer."
+    }
   }
 }

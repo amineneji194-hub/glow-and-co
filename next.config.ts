@@ -3,6 +3,13 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
-const nextConfig: NextConfig = {/* config options here */};
+const nextConfig: NextConfig = {
+  images: {
+    remotePatterns: [
+      // Placeholders démo (photos réelles de Safa à brancher après la vente).
+      { protocol: "https", hostname: "images.unsplash.com" },
+    ],
+  },
+};
 
 export default withNextIntl(nextConfig);
