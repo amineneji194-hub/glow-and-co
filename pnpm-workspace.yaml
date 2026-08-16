@@ -1,3 +1,13 @@
+# pnpm 11 reads project settings from here (not .npmrc for pnpm-specific keys).
+
+# Dependency build scripts: these ship prebuilt binaries / are optional, so we
+# intentionally skip their postinstall build steps.
 allowBuilds:
+  "@parcel/watcher": false
+  "@swc/core": false
   sharp: false
   unrs-resolver: false
+
+# Don't reconcile node_modules before every `pnpm <script>` run: avoids the
+# non-interactive install error inside Git hooks and CI.
+verifyDepsBeforeRun: false
