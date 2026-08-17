@@ -51,5 +51,8 @@ Thumbs.db
 # Certificates
 *.pem
 
+# Demo screenshots (generated previews, not source)
+/screenshots
+
 # Misc
 *.tsbuildinfo
